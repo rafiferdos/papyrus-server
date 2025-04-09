@@ -3,5 +3,5 @@ dist
 coverage
 instructions.txt
 
-.env
 .vercel
+config.bat
